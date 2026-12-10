@@ -23,11 +23,11 @@ Developed by:
 
 ## Overview
 
-This macro was developed to automatically segment and quantify lipid droplets (LDs) and fat cells (adipocytes) in hematoxylin and eosin (H&E)-stained histological images.
+This machine learning-based ImageJ/Fiji macro was developed to automatically segment and quantify lipid droplets (LDs) and fat cells (adipocytes) in hematoxylin and eosin (H&E)-stained histological images.
 
-The workflow combines a supervised pixel classification approach using Trainable Weka Segmentation with binary image processing, morphological operations and particle filtering based on area and circularity.
+The workflow combines supervised machine learning for pixel classification using Trainable Weka Segmentation with binary image processing, morphological operations and particle filtering based on area and circularity.
 
-For each input image, the macro exports quantitative measurements, binary segmentation masks and regions of interest (ROIs) for subsequent analysis and visual inspection.
+For each input image, the macro automatically exports quantitative measurements, binary segmentation masks and regions of interest (ROIs), facilitating subsequent quantitative analysis, visual inspection and validation of the segmentation results.
 
 ## Reproducibility statement
 
